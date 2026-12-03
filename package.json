@@ -1,0 +1,14 @@
+{
+  "name": "unified-log-aggregation",
+  "version": "1.0.0",
+  "description": "Unified log aggregation system - aggregates logs from Salesforce, Omnivore, and OD portal into a unified view with bug tracking",
+  "main": "dashboard/server.js",
+  "scripts": {
+    "start": "node dashboard/server.js",
+    "dev": "node dashboard/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
