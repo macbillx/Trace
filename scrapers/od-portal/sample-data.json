@@ -1,0 +1,26 @@
+{
+  "logs": [
+    {
+      "id": "OD-001",
+      "timestamp": "2026-12-03T10:32:00Z",
+      "severity": "warn",
+      "component": "payment-gateway",
+      "message": "Payment timeout after 30s",
+      "url": "https://portal.example.com/payments",
+      "portalId": "portal-42",
+      "userId": "user-123",
+      "sessionId": "sess-789"
+    },
+    {
+      "id": "OD-002",
+      "timestamp": "2026-12-03T10:34:00Z",
+      "severity": "error",
+      "component": "auth-service",
+      "message": "Auth service unreachable",
+      "url": "https://portal.example.com/auth",
+      "portalId": "portal-42",
+      "userId": "user-123",
+      "sessionId": "sess-789"
+    }
+  ]
+}

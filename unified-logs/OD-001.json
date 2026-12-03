@@ -1,0 +1,17 @@
+{
+  "id": "OD-001",
+  "source": "od-portal",
+  "timestamp": "2026-12-03T10:32:00Z",
+  "level": "warn",
+  "component": "payment-gateway",
+  "message": "Payment timeout after 30s",
+  "stack_trace": "",
+  "url": "https://portal.example.com/payments",
+  "metadata": {
+    "od-portal": {
+      "portalId": "portal-42",
+      "userId": "user-123",
+      "sessionId": "sess-789"
+    }
+  }
+}

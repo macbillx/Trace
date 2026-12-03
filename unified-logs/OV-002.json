@@ -1,0 +1,18 @@
+{
+  "id": "OV-002",
+  "source": "omnivore",
+  "timestamp": "2026-12-03T10:33:00Z",
+  "level": "info",
+  "component": "health-check",
+  "message": "Health check passed",
+  "stack_trace": "",
+  "url": "https://api.example.com/v1/health",
+  "metadata": {
+    "omnivore": {
+      "method": "GET",
+      "path": "/api/health",
+      "statusCode": "200",
+      "responseTime": "45ms"
+    }
+  }
+}

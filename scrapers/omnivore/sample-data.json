@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "id": "OV-001",
+      "createdAt": "2026-12-03T10:31:00Z",
+      "method": "POST",
+      "path": "/api/users",
+      "statusCode": "500",
+      "error": "Internal server error",
+      "message": "POST /api/users returned 500",
+      "url": "https://api.example.com/v1/users",
+      "statusCode": "500"
+    },
+    {
+      "id": "OV-002",
+      "createdAt": "2026-12-03T10:33:00Z",
+      "method": "GET",
+      "path": "/api/health",
+      "statusCode": "200",
+      "error": null,
+      "message": "Health check passed",
+      "url": "https://api.example.com/v1/health",
+      "statusCode": "200"
+    }
+  ]
+}

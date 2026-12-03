@@ -1,0 +1,17 @@
+{
+  "id": "SF-002",
+  "source": "salesforce",
+  "timestamp": "2026-12-03T10:35:00Z",
+  "level": "info",
+  "component": "auth-service",
+  "message": "User jane.doe logged in successfully",
+  "stack_trace": "",
+  "url": "https://login.salesforce.com/SF-002",
+  "metadata": {
+    "salesforce": {
+      "accountId": "0015A00001XYZ",
+      "caseNumber": "",
+      "errorCode": ""
+    }
+  }
+}

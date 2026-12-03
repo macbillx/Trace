@@ -1,0 +1,17 @@
+{
+  "id": "SF-001",
+  "source": "salesforce",
+  "timestamp": "2026-12-03T10:30:00Z",
+  "level": "error",
+  "component": "auth-service",
+  "message": "Failed to authenticate user john.doe",
+  "stack_trace": "",
+  "url": "https://login.salesforce.com/SF-001",
+  "metadata": {
+    "salesforce": {
+      "accountId": "0015A00001XYZ",
+      "caseNumber": "12345678",
+      "errorCode": "INVALID_SESSION"
+    }
+  }
+}

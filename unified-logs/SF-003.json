@@ -1,0 +1,17 @@
+{
+  "id": "SF-003",
+  "source": "salesforce",
+  "timestamp": "2026-12-03T10:40:00Z",
+  "level": "error",
+  "component": "payment-service",
+  "message": "Payment processing failed",
+  "stack_trace": "",
+  "url": "https://login.salesforce.com/SF-003",
+  "metadata": {
+    "salesforce": {
+      "accountId": "0015A00001ABC",
+      "caseNumber": "87654321",
+      "errorCode": "PAYMENT_TIMEOUT"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "OD-002",
+  "source": "od-portal",
+  "timestamp": "2026-12-03T10:34:00Z",
+  "level": "error",
+  "component": "auth-service",
+  "message": "Auth service unreachable",
+  "stack_trace": "",
+  "url": "https://portal.example.com/auth",
+  "metadata": {
+    "od-portal": {
+      "portalId": "portal-42",
+      "userId": "user-123",
+      "sessionId": "sess-789"
+    }
+  }
+}

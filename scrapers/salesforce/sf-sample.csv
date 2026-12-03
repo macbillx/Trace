@@ -1,0 +1,3 @@
+SF-001,salesforce,error,auth-service,Failed to authenticate user john.doe,https://login.salesforce.com/SF-001,{"accountId":"0015A00001XYZ","caseNumber":"12345678","errorCode":"INVALID_SESSION"}
+SF-003,salesforce,error,payment-service,Payment processing failed,https://login.salesforce.com/SF-003,{"accountId":"0015A00001ABC","caseNumber":"87654321","errorCode":"PAYMENT_TIMEOUT"}
+SF-002,salesforce,info,auth-service,User jane.doe logged in successfully,https://login.salesforce.com/SF-002,{}
